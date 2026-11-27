@@ -1,0 +1,9 @@
+<h2>Mis favoritos</h2>
+@for (r of guardados(); track r.id) {
+  <article>
+    <h3>{{ r.autor }}</h3>
+    <p>{{ r.texto }}</p>
+  </article>
+} @empty {
+  <p>Aún no tienes elementos guardados en favoritos.</p>
+}

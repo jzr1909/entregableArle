@@ -1,0 +1,26 @@
+<header class="cabecera">
+  <h1>{{ titulo() }}</h1>
+  <p>Rutas seguras del club</p>
+  <nav aria-label="Principal">
+    <a
+      routerLink="/"
+      routerLinkActive="activo"
+      [routerLinkActiveOptions]="{ exact: true }"
+      >Inicio</a
+    >
+    <a routerLink="/favoritos" routerLinkActive="activo">
+      Favoritos ({{ favoritos.total() }})
+    </a>
+    <a routerLink="/guia" routerLinkActive="activo">Guía de seguridad</a>
+
+    <a routerLink="/nuevo" routerLinkActive="activo">Nuevo refugio</a>
+  </nav>
+</header>
+
+<main>
+  <router-outlet />
+</main>
+
+<footer>
+  <h2>{{ club() }} - {{ anio() }}</h2>
+</footer>

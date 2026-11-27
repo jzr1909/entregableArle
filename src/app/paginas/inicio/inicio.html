@@ -1,0 +1,16 @@
+<h2>Refugios de montaña</h2>
+<p>Reservas solicitadas: {{ reservasSolicitadas() }}</p>
+<section class="rejilla">
+  @for (r of refugios; track r.id) {
+    <div class="tarjeta-item">
+      <app-tarjeta-refugio
+        [refugio]="r"
+        (reservar)="registrarReserva($event)"
+      />
+      <a [routerLink]="['/refugio', r.id]">Ver detalle</a>
+    </div>
+  }
+  <p>Te faltan {{ mochila.faltan() }} objetos</p>
+  <button type="button" (click)="mochila.agregar('Agua')">Agua</button>
+  <button type="button" (click)="mochila.agregar('Linterna')">Linterna</button>
+</section>

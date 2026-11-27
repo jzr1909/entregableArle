@@ -1,0 +1,50 @@
+<h2>Nuevo refugio</h2>
+
+<form [formGroup]="form" (ngSubmit)="guardar()">
+  <div>
+    <label for="id">Nombre o identificador</label>
+    <input id="id" type="text" formControlName="id" />
+    @if (form.controls.id.touched && form.controls.id.invalid) {
+      <small>Mínimo 3 caracteres.</small>
+    }
+  </div>
+
+  <div>
+    <label for="autor">Autor</label>
+    <input id="autor" type="text" formControlName="autor" />
+    @if (form.controls.autor.touched && form.controls.autor.invalid) {
+      <small>Mínimo 3 caracteres.</small>
+    }
+  </div>
+
+  <div>
+    <label for="texto">Descripción</label>
+    <textarea id="texto" rows="3" formControlName="texto"></textarea>
+    @if (form.controls.texto.touched && form.controls.texto.invalid) {
+      <small>Mínimo 10 caracteres.</small>
+    }
+  </div>
+
+  <fieldset>
+    <legend>Servicios</legend>
+    @for (srv of serviciosDisponibles; track srv) {
+      <label>
+        <input
+          type="checkbox"
+          [checked]="serviciosElegidos().includes(srv)"
+          (change)="alternarServicio(srv)"
+        />
+        {{ srv }}
+      </label>
+    }
+  </fieldset>
+
+  <div>
+    <label>
+      <input type="checkbox" formControlName="tieneAgua" />
+      Tiene agua
+    </label>
+  </div>
+
+  <button type="submit">Guardar</button>
+</form>

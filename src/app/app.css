@@ -1,0 +1,39 @@
+.cabecera {
+      background-color: #2e7d32; /* Verde suave/elegante */
+      color: #ffffff;            /* Texto blanco */
+      padding: 20px 30px;        /* Espacio interno */
+      border-radius: 12px;       /* Bordes redondeados/suaves */
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra sutil para el recuadro */
+      
+      /* Alineación del contenido */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cabecera h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-family: Arial, sans-serif;
+    }
+
+    .cabecera nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      transition: opacity 0.2s;
+    }
+
+    .cabecera nav a:hover {
+      opacity: 0.8; /* Efecto al pasar el cursor */
+    }
+
+
+    footer {
+  background-color: #f8f9fa; /* Fondo claro */
+  text-align: center;         /* Texto centrado */
+  padding: 1rem;              /* Relleno de 1rem */
+  color: #333333;             /* Color de texto legible */
+}

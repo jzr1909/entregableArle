@@ -1,0 +1,26 @@
+<h2>Explorar refugios</h2>
+
+<div>
+  <button type="button" (click)="filtrar()">Todos</button>
+  <button type="button" (click)="filtrar('camas')">Camas</button>
+  <button type="button" (click)="filtrar('cocina')">Cocina</button>
+  <button type="button" (click)="filtrar('baños')">Baños</button>
+</div>
+
+<p>Enlace actual: <code>{{ urlActual }}</code></p>
+<button type="button" (click)="copiarEnlace()">Copiar enlace</button>
+@if (copiado()) {
+  <span> ¡Enlace copiado!</span>
+}
+
+<section>
+  @for (r of filtrados(); track r.id) {
+    <article>
+      <h3>{{ r.id }} — {{ r.autor }}</h3>
+      <p>{{ r.texto }}</p>
+      <a [routerLink]="['/refugio', r.id]">Ver detalle</a>
+    </article>
+  } @empty {
+    <p>No hay refugios con ese servicio.</p>
+  }
+</section> // quede pagina 68, nivel 7

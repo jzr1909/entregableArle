@@ -1,0 +1,16 @@
+@if (refugio(); as r) {
+  <article>
+    <h2>{{ r.id }} — {{ r.autor }}</h2>
+    <p>{{ r.texto }}</p>
+    <p>Agua potable: {{ r.tieneAgua ? 'Sí' : 'No' }}</p>
+    <p>Servicios: {{ r.servicios.join(', ') }}</p>
+
+    <button type="button" (click)="favoritos.alternar(r.id)">
+      {{ favoritos.esFavorito(r.id) ? 'Quitar de favoritos' : 'Guardar en favoritos' }}
+    </button>
+    <a routerLink="/refugios">Volver a la lista</a>
+  </article>
+} @else {
+  <p>No encontramos ningún refugio con el identificador <strong>{{ id() }}</strong>.</p>
+  <a routerLink="/refugios">Ver todos los refugios</a>
+}
