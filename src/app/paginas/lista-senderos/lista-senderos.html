@@ -1,0 +1,28 @@
+<h2>Senderos del club</h2>
+
+<nav aria-label="Filtrar por dificultad">
+  <a routerLink="/senderos">Todas</a>
+  <a routerLink="/senderos" [queryParams]="{ dificultad: 'baja' }">Baja</a>
+  <a routerLink="/senderos" [queryParams]="{ dificultad: 'media' }">Media</a>
+  <a routerLink="/senderos" [queryParams]="{ dificultad: 'alta' }">Alta</a>
+</nav>
+
+@if (servicio.cargando()) {
+  <p role="status">Cargando senderos...</p>
+} @else if (servicio.error()) {
+  <p role="alert">No pudimos cargar los senderos. Intenta de nuevo.</p>
+} @else {
+  <section class="rejilla">
+    @for (s of visibles(); track s.id) {
+      <article class="tarjeta">
+        <h3>
+          <a [routerLink]="['/senderos', s.id]">{{ s.nombre }}</a>
+        </h3>
+        <p>{{ s.region }} · {{ s.distanciaKm }} km · {{ s.desnivelM }} m</p>
+        <span>Dificultad: {{ s.dificultad }}</span>
+      </article>
+    } @empty {
+      <p>No hay senderos para ese filtro.</p>
+    }
+  </section>
+}

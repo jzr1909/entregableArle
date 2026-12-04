@@ -1,0 +1,127 @@
+.encabezado-inicio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.encabezado-inicio h2 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+
+.badge-reservas {
+  background-color: var(--primario-claro);
+  color: var(--primario);
+  border: 1px solid #c3dac9;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.grilla-refugios {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.tarjeta-refugio {
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.25rem;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.tarjeta-refugio h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.tarjeta-refugio p,
+.tarjeta-refugio ul {
+  margin: 0;
+}
+
+.tarjeta-refugio ul {
+  padding-left: 1.2rem;
+  color: var(--texto-muted);
+}
+
+.etiqueta-agua {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primario);
+  background-color: var(--primario-claro);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.acciones-tarjeta {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.btn-reservar {
+  background-color: var(--primario);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.48rem 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-reservar:hover {
+  background-color: var(--primario-hover);
+}
+
+.panel-mochila {
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--sombra);
+}
+
+.panel-mochila p {
+  margin: 0 0 0.85rem;
+  font-weight: 600;
+}
+
+.lista-objetos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.btn-objeto {
+  background-color: var(--superficie-suave);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 0.45rem 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-objeto:hover {
+  background-color: var(--primario-claro);
+  border-color: var(--primario);
+  color: var(--primario);
+}

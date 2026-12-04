@@ -1,1 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --fondo: #f4f7f4;
+  --superficie: #ffffff;
+  --superficie-suave: #eef3ee;
+  --texto: #18221b;
+  --texto-muted: #526358;
+  --primario: #1f5c36;
+  --primario-hover: #164427;
+  --primario-claro: #e3efe7;
+  --borde: #d5dfd7;
+  --sombra: 0 4px 14px rgba(24, 34, 27, 0.06);
+  --radio: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--primario);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

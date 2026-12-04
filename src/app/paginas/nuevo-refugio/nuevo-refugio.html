@@ -1,7 +1,7 @@
 <h2>Nuevo refugio</h2>
 
-<form [formGroup]="form" (ngSubmit)="guardar()">
-  <div>
+<form class="formulario-card" [formGroup]="form" (ngSubmit)="guardar()">
+  <div class="campo-grupo">
     <label for="id">Nombre o identificador</label>
     <input id="id" type="text" formControlName="id" />
     @if (form.controls.id.touched && form.controls.id.invalid) {
@@ -9,7 +9,7 @@
     }
   </div>
 
-  <div>
+  <div class="campo-grupo">
     <label for="autor">Autor</label>
     <input id="autor" type="text" formControlName="autor" />
     @if (form.controls.autor.touched && form.controls.autor.invalid) {
@@ -17,7 +17,7 @@
     }
   </div>
 
-  <div>
+  <div class="campo-grupo">
     <label for="texto">Descripción</label>
     <textarea id="texto" rows="3" formControlName="texto"></textarea>
     @if (form.controls.texto.touched && form.controls.texto.invalid) {
@@ -25,26 +25,28 @@
     }
   </div>
 
-  <fieldset>
+  <fieldset class="grupo-servicios">
     <legend>Servicios</legend>
-    @for (srv of serviciosDisponibles; track srv) {
-      <label>
-        <input
-          type="checkbox"
-          [checked]="serviciosElegidos().includes(srv)"
-          (change)="alternarServicio(srv)"
-        />
-        {{ srv }}
-      </label>
-    }
+    <div class="opciones-servicios">
+      @for (srv of serviciosDisponibles; track srv) {
+        <label>
+          <input
+            type="checkbox"
+            [checked]="serviciosElegidos().includes(srv)"
+            (change)="alternarServicio(srv)"
+          />
+          {{ srv }}
+        </label>
+      }
+    </div>
   </fieldset>
 
   <div>
-    <label>
+    <label class="campo-checkbox">
       <input type="checkbox" formControlName="tieneAgua" />
       Tiene agua
     </label>
   </div>
 
-  <button type="submit">Guardar</button>
+  <button type="submit" class="btn-guardar">Guardar</button>
 </form>

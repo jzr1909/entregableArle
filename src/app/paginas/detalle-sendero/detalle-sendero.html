@@ -1,0 +1,8 @@
+@if (sendero(); as s) {
+  <article>
+    <h2>{{ s.nombre }}</h2>
+    <p>{{ s.descripcion }}</p>
+    <p>Región: {{ s.region }} · {{ s.distanciaKm }} km · {{ s.desnivelM }} m</p>
+    <a routerLink="/senderos">Volver a senderos</a>
+  </article>
+}

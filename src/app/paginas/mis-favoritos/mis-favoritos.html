@@ -1,9 +1,16 @@
-<h2>Mis favoritos</h2>
-@for (r of guardados(); track r.id) {
-  <article>
-    <h3>{{ r.autor }}</h3>
-    <p>{{ r.texto }}</p>
-  </article>
-} @empty {
-  <p>Aún no tienes elementos guardados en favoritos.</p>
-}
+<section class="panel-favoritos">
+  <h2>Mis favoritos</h2>
+
+  @if (guardados().length > 0) {
+    <div class="grilla-favoritos">
+      @for (r of guardados(); track r.id) {
+        <article class="tarjeta-refugio">
+          <h3>{{ r.autor }}</h3>
+          <p>{{ r.texto }}</p>
+        </article>
+      }
+    </div>
+  } @else {
+    <p class="estado-vacio">Aún no tienes elementos guardados en favoritos.</p>
+  }
+</section>

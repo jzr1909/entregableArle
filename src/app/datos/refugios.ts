@@ -15,4 +15,4 @@ export const refugios: Refugio[] = [
      servicios: ['camas'],
      tieneAgua: true
     },
-]; //quede en pagina 38
+];

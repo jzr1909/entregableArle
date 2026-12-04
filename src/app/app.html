@@ -1,26 +1,23 @@
-<header class="cabecera">
-  <h1>{{ titulo() }}</h1>
-  <p>Rutas seguras del club</p>
-  <nav aria-label="Principal">
-    <a
-      routerLink="/"
-      routerLinkActive="activo"
-      [routerLinkActiveOptions]="{ exact: true }"
-      >Inicio</a
-    >
-    <a routerLink="/favoritos" routerLinkActive="activo">
-      Favoritos ({{ favoritos.total() }})
-    </a>
-    <a routerLink="/guia" routerLinkActive="activo">Guía de seguridad</a>
+<header class="barra-superior">
+  <div class="barra-contenido">
+    <div class="bloque-marca">
+      <h1 class="marca"><a routerLink="/">Senderos</a></h1>
+      <span class="subtitulo-marca">Rutas seguras del club</span>
+    </div>
 
-    <a routerLink="/nuevo" routerLinkActive="activo">Nuevo refugio</a>
-  </nav>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a routerLink="/" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+      <a routerLink="/favoritos" routerLinkActive="activo">Favoritos</a>
+      <a routerLink="/guia" routerLinkActive="activo">Guía de seguridad</a>
+      <a routerLink="/nuevo" routerLinkActive="activo">Nuevo refugio</a>
+    </nav>
+  </div>
 </header>
 
-<main>
+<main class="contenedor-principal">
   <router-outlet />
 </main>
 
-<footer>
-  <h2>{{ club() }} - {{ anio() }}</h2>
+<footer class="pie-pagina">
+  Club de Montaña Cumbre - 2026
 </footer>

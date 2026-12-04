@@ -1,0 +1,102 @@
+.formulario-card {
+  max-width: 620px;
+  margin: 0 auto;
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.75rem;
+  box-shadow: var(--sombra);
+}
+
+.formulario-card h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.55rem;
+}
+
+.campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.campo-grupo label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--texto);
+}
+
+.campo-grupo input,
+.campo-grupo select,
+.campo-grupo textarea {
+  width: 100%;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+  background-color: #ffffff;
+  color: var(--texto);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.campo-grupo textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.campo-grupo input:focus,
+.campo-grupo select:focus,
+.campo-grupo textarea:focus {
+  outline: none;
+  border-color: var(--primario);
+  box-shadow: 0 0 0 3px var(--primario-claro);
+}
+
+.grupo-servicios {
+  border: 1px solid var(--borde);
+  background-color: var(--superficie-suave);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.grupo-servicios legend {
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0 0.35rem;
+}
+
+.opciones-servicios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.35rem;
+}
+
+.opciones-servicios label,
+.campo-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.campo-checkbox {
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+.btn-guardar {
+  background-color: var(--primario);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-guardar:hover {
+  background-color: var(--primario-hover);
+}

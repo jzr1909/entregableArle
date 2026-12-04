@@ -1,0 +1,27 @@
+.panel-favoritos {
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.75rem;
+  box-shadow: var(--sombra);
+}
+
+.panel-favoritos h2 {
+  margin: 0 0 1rem;
+  font-size: 1.55rem;
+}
+
+.estado-vacio {
+  background-color: var(--superficie-suave);
+  border: 1px dashed var(--borde);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--texto-muted);
+}
+
+.grilla-favoritos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.1rem;
+}

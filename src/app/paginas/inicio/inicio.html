@@ -1,16 +1,26 @@
-<h2>Refugios de montaña</h2>
-<p>Reservas solicitadas: {{ reservasSolicitadas() }}</p>
-<section class="rejilla">
+<div class="encabezado-inicio">
+  <h2>Refugios de montaña</h2>
+  <p class="badge-reservas">Reservas solicitadas: {{ reservasSolicitadas() }}</p>
+</div>
+
+<section class="rejilla grilla-refugios">
   @for (r of refugios; track r.id) {
-    <div class="tarjeta-item">
+    <div class="tarjeta-item tarjeta-refugio">
       <app-tarjeta-refugio
         [refugio]="r"
         (reservar)="registrarReserva($event)"
       />
-      <a [routerLink]="['/refugio', r.id]">Ver detalle</a>
+      <div class="acciones-tarjeta">
+        <a [routerLink]="['/refugio', r.id]">Ver detalle</a>
+      </div>
     </div>
   }
+</section>
+
+<section class="panel-mochila">
   <p>Te faltan {{ mochila.faltan() }} objetos</p>
-  <button type="button" (click)="mochila.agregar('Agua')">Agua</button>
-  <button type="button" (click)="mochila.agregar('Linterna')">Linterna</button>
+  <div class="lista-objetos">
+    <button type="button" class="btn-objeto" (click)="mochila.agregar('Agua')">Agua</button>
+    <button type="button" class="btn-objeto" (click)="mochila.agregar('Linterna')">Linterna</button>
+  </div>
 </section>

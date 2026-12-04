@@ -1,39 +1,83 @@
-.cabecera {
-      background-color: #2e7d32; /* Verde suave/elegante */
-      color: #ffffff;            /* Texto blanco */
-      padding: 20px 30px;        /* Espacio interno */
-      border-radius: 12px;       /* Bordes redondeados/suaves */
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra sutil para el recuadro */
-      
-      /* Alineación del contenido */
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
 
-    .cabecera h1 {
-      margin: 0;
-      font-size: 1.5rem;
-      font-family: Arial, sans-serif;
-    }
+.barra-superior {
+  background-color: var(--primario);
+  color: #ffffff;
+  padding: 0.9rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
 
-    .cabecera nav a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-left: 20px;
-      font-family: Arial, sans-serif;
-      font-weight: bold;
-      transition: opacity 0.2s;
-    }
+.barra-contenido {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
 
-    .cabecera nav a:hover {
-      opacity: 0.8; /* Efecto al pasar el cursor */
-    }
+.bloque-marca {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
 
+.marca {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
 
-    footer {
-  background-color: #f8f9fa; /* Fondo claro */
-  text-align: center;         /* Texto centrado */
-  padding: 1rem;              /* Relleno de 1rem */
-  color: #333333;             /* Color de texto legible */
+.marca a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.subtitulo-marca {
+  font-size: 0.875rem;
+  opacity: 0.88;
+}
+
+.navegacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.navegacion a {
+  color: #ffffff;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.navegacion a:hover,
+.navegacion a.activo {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.contenedor-principal {
+  flex: 1;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.pie-pagina {
+  background-color: var(--superficie);
+  border-top: 1px solid var(--borde);
+  color: var(--texto-muted);
+  text-align: center;
+  padding: 1.1rem 1.5rem;
+  font-size: 0.9rem;
 }

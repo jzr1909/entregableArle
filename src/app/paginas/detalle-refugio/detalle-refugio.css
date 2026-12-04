@@ -1,0 +1,145 @@
+.detalle-card {
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+  box-shadow: var(--sombra);
+}
+
+.detalle-card h2 {
+  margin-top: 0;
+}
+
+.detalle-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.btn-primario {
+  background-color: var(--primario);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primario:hover {
+  background-color: var(--primario-hover);
+}
+
+.pestanas-detalle {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--borde);
+  padding-bottom: 0.5rem;
+  margin: 1.25rem 0 1rem;
+}
+
+.pestanas-detalle a {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.pestanas-detalle a.activo {
+  background-color: var(--primario-claro);
+  color: var(--primario);
+  font-weight: 600;
+}
+
+.detalle-card {
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.75rem;
+  box-shadow: var(--sombra);
+}
+
+.detalle-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.detalle-encabezado h2 {
+  margin: 0;
+  font-size: 1.55rem;
+}
+
+.insignia-agua {
+  background-color: var(--primario-claro);
+  color: var(--primario);
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+.detalle-texto {
+  margin: 0 0 0.85rem;
+  font-size: 1rem;
+  color: var(--texto);
+}
+
+.detalle-dato {
+  margin: 0 0 1.25rem;
+  color: var(--texto-muted);
+}
+
+.detalle-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.btn-primario {
+  background-color: var(--primario);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-primario:hover {
+  background-color: var(--primario-hover);
+}
+
+.enlace-volver {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.pestanas-detalle {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--borde);
+  padding-bottom: 0.5rem;
+  margin: 1.25rem 0 1rem;
+}
+
+.pestanas-detalle a {
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.pestanas-detalle a.activo {
+  background-color: var(--primario-claro);
+  color: var(--primario);
+  font-weight: 600;
+}
